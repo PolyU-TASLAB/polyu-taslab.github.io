@@ -1,12 +1,17 @@
 ---
 title: TAS LAB Conducts On-Site Assessment at Discovery Bay Golf Club for Robot-Dog Patrol against Wild Boars
 subtitle: news
-image: images/news/20261215_discovery_bay_golf/cover.jpg
+image: images/news/20261215_discovery_bay_golf/course_boar_damage.jpg
 tags: news
 order:
 ---
 
 On 15 December 2026, at the invitation of **Discovery Bay Golf Club**, a team from the Trustworthy AI and Autonomous Systems Laboratory (TAS LAB) at The Hong Kong Polytechnic University (PolyU), led by **Prof. Weisong Wen**, visited the club's course in Discovery Bay, Lantau Island. The visit was an on-site assessment of whether quadruped robots (robot dogs) can patrol the course at night and humanely move wild boars away from the turf.
+
+<div class="news-photos" data-cols="1">
+  <figure><img src="{{ site.baseurl }}/images/news/20261215_discovery_bay_golf/course_boar_damage.jpg" alt="A fairway at Discovery Bay Golf Club under blue sky, with several patches of turf rooted up by wild boars in the foreground."></figure>
+</div>
+<p class="news-caption">A fairway at Discovery Bay Golf Club. The bare patches in the foreground were rooted up by wild boars.</p>
 
 Wild boars from the surrounding hillsides enter the course at night and root up fairways and roughs while searching for food, leaving patches of overturned grass that the greenkeeping team must repair. During the visit, the team walked the course with the club, documented areas of turf turned over by wild boars, and discussed boar activity patterns, the holes most often affected, and what night-time robot patrols would need to work safely alongside staff and golf carts.
 
