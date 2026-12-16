@@ -3,7 +3,7 @@ name: Yang Mokui
 image: images/team/yang_mokui.jpg
 role: ms
 affiliation: Hong Kong Polytechnic University
-order: 1
+order: 3
 
 links:
   home-page: /

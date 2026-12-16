@@ -3,7 +3,7 @@ name: WANG Junzhe
 image: images/team/wang_junzhe.jpg
 role: ms
 affiliation: Hong Kong Polytechnic University
-order: 114
+order: 9
 links:
   email: cooper.wang@connect.polyu.hk
   profile: 

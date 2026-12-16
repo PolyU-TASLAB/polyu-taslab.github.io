@@ -3,7 +3,7 @@ name: Qiu Shaoting
 image: images/team/shaoting.jpg
 role: phd  # pi / postdoc / phd / ms / under / ra / visiting
 affiliation: Hong Kong Polytechnic University
-order: 1
+order: 4
 
 links:
   home-page: /

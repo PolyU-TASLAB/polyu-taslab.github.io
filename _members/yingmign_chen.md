@@ -3,7 +3,7 @@ name: Chen Yingming
 image: images/team/yingming_chen.jpg
 role: ms  # pi / postdoc / phd / ms / under / ra / visiting
 affiliation: Hong Kong Polytechnic University
-order: 101
+order: 1
 
 links:
   home-page: https://github.com/AndyPawn/andypawn.github.io

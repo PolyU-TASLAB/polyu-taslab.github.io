@@ -3,7 +3,7 @@ name: Qin Qijun
 image: images/team/qijun.jpg
 role: ms  # pi / postdoc / phd / ms / under / ra / visiting
 affiliation: Hong Kong Polytechnic University
-order: 2
+order: 4
 
 links:
   github: https://github.com/QuintinUmi

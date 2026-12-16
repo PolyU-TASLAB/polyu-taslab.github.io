@@ -3,7 +3,7 @@ name: Wang Xin
 image: images/team/wang_xin.jpg
 role: phd
 affiliation: Hong Kong Polytechnic University
-order: 8.5
+order: 9
 
 links:
   home-page: 

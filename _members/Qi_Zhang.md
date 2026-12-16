@@ -3,7 +3,7 @@ name: Qi Zhang
 image: images/team/qi_zhang.jpg
 role: ms
 affiliation: Hong Kong Polytechnic University
-order: 104
+order: 7
 
 links:
   email: zhangqi318@hotmail.com

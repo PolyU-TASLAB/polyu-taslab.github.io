@@ -3,7 +3,7 @@ name: Chen Hongchang
 image: images/team/hongchang.jpg
 role:  phd
 affiliation: Hong Kong Polytechnic University
-order: 9
+order: 10
 
 links:
   home-page: 

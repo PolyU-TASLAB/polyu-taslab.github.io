@@ -3,7 +3,7 @@ name: Cao Yifeng
 image: images/team/cao_yifeng.jpg
 role: phd  # pi / postdoc / phd / ms / under / ra / visiting
 affiliation: Hong Kong Polytechnic University
-order: 4
+order: 2
 
 links:
   home-page: https://github.com/Y329Cao

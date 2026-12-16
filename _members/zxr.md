@@ -3,7 +3,7 @@ name: Zhang Xinrui
 image: images/team/zxr.jpg
 role: ms
 affiliation: Hong Kong Polytechnic University
-order: 105
+order: 8
 
 links:
   home-page: 

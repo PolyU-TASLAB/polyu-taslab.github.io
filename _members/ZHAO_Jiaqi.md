@@ -3,7 +3,7 @@ name: ZHAO Jiaqi
 image: images/team/zhao_jiaqi.jpg
 role: ms
 affiliation: Hong Kong Polytechnic University
-order: 1
+order: 2
 
 links:
   home-page: https://www.linkedin.com/in/jiaqi-zhao-7ab009228
