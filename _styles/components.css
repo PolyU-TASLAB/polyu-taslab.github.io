@@ -2337,6 +2337,10 @@ a.partner-tile:hover {
   --cols: 3;
 }
 
+.news-photos[data-cols="4"] {
+  --cols: 4;
+}
+
 .news-photos figure {
   margin: 0;
   min-width: 0;
@@ -2433,7 +2437,8 @@ a.partner-tile:hover {
 }
 
 @media (max-width: 640px) {
-  .news-photos[data-cols="3"] {
+  .news-photos[data-cols="3"],
+  .news-photos[data-cols="4"] {
     --cols: 2;
   }
   .news-photos[data-layout=mixed] {
