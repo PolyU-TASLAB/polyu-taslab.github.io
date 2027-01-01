@@ -2399,6 +2399,7 @@ a.partner-tile:hover {
 .news-photos[data-cols="1"] { max-width: 720px; }
 .news-photos[data-cols="2"] { --cols: 2; }
 .news-photos[data-cols="3"] { --cols: 3; }
+.news-photos[data-cols="4"] { --cols: 4; }
 
 .news-photos figure {
   margin: 0;
@@ -2489,7 +2490,8 @@ a.partner-tile:hover {
 }
 
 @media (max-width: 640px) {
-  .news-photos[data-cols="3"] { --cols: 2; }
+  .news-photos[data-cols="3"],
+  .news-photos[data-cols="4"] { --cols: 2; }
 
   .news-photos[data-layout="mixed"] {
     grid-template-columns: 1fr;
